@@ -1,0 +1,11 @@
+# Node modules
+node_modules/
+
+# dotenv environment variables
+.env
+
+# Uploads folder (optional, যদি images push না করতে চান)
+uploads/
+
+# VS Code settings
+.vscode/
